@@ -107,7 +107,7 @@
     },
     {
       "repository": "emreocell/Praxi-Bot",
-      "stars": 27,
+      "stars": 26,
       "language": "Rust",
       "description": "Local-first, open-source AI agent platform built with Rust and Tauri. Desktop automation, multi-agent workflows, permission controls, and local or cloud LLMs.",
       "ownerType": "User",
@@ -212,7 +212,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4165,
+      "stars": 4168,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
@@ -272,7 +272,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 132,
+      "stars": 131,
       "language": "TypeScript",
       "description": "One app for all your coding agents: Claude Code, Codex, Cursor and 15 more, on the subscriptions you already pay for. Run them side by side, or let them split a job and review each other's work. Free, open source.",
       "ownerType": "User",
