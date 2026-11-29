@@ -67,7 +67,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 128,
+      "stars": 129,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -274,7 +274,7 @@
       "repository": "splashxmoon/friday-code",
       "stars": 131,
       "language": "TypeScript",
-      "description": "One app for all your coding agents: Claude Code, Codex, Cursor and 15 more, on the subscriptions you already pay for. Run them side by side, or let them split a job and review each other's work. Free, open source.",
+      "description": "The open-source alternative to Devin. Friday is your personal AI engineer: give it a task and it plans the work, splits it across Claude Code, Codex and 20 more coding agents, checks the result, and keeps going until it's done.",
       "ownerType": "User",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/89994154?v=4",
       "prs": [
