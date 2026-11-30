@@ -212,7 +212,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4169,
+      "stars": 4170,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
@@ -272,9 +272,9 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 131,
+      "stars": 133,
       "language": "TypeScript",
-      "description": "The open-source alternative to Devin. Friday is your personal AI engineer: give it a task and it plans the work, splits it across Claude Code, Codex and 20 more coding agents, checks the result, and keeps going until it's done.",
+      "description": "One app for all your coding agents. Run Claude Code, Codex, Cursor and 20 more side by side, or hand them a job. Runs local models too (Ollama, LM Studio, llama.cpp). ",
       "ownerType": "User",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/89994154?v=4",
       "prs": [
