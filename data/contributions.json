@@ -211,8 +211,33 @@
       ]
     },
     {
+      "repository": "NexyPy/nexy",
+      "stars": 11,
+      "language": "Python",
+      "description": "Next.js, in Python. Same file routes, same layouts, same islands, with Python on the server. FastAPI + Vite in one process: no second server, no CORS block.",
+      "ownerType": "Organization",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/194209359?v=4",
+      "prs": [
+        {
+          "number": 737,
+          "title": "feat: list the pages of a dynamic route in the sitemap with static_params",
+          "mergedAt": "2026-11-30T20:09:41Z"
+        },
+        {
+          "number": 691,
+          "title": "test(e2e): measure the reload from save to browser",
+          "mergedAt": "2026-11-27T14:14:53Z"
+        },
+        {
+          "number": 672,
+          "title": "feat(router): add useRateLimit, a 429 for a client that calls too often",
+          "mergedAt": "2026-11-26T19:43:09Z"
+        }
+      ]
+    },
+    {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4170,
+      "stars": 4172,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
@@ -227,26 +252,6 @@
           "number": 5434,
           "title": "feat(mcp): add Airtable to server catalog",
           "mergedAt": "2026-11-05T22:36:35Z"
-        }
-      ]
-    },
-    {
-      "repository": "NexyPy/nexy",
-      "stars": 11,
-      "language": "Python",
-      "description": "Next.js, in Python. Same file routes, same layouts, same islands, with Python on the server. FastAPI + Vite in one process: no second server, no CORS block.",
-      "ownerType": "Organization",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/194209359?v=4",
-      "prs": [
-        {
-          "number": 691,
-          "title": "test(e2e): measure the reload from save to browser",
-          "mergedAt": "2026-11-27T14:14:53Z"
-        },
-        {
-          "number": 672,
-          "title": "feat(router): add useRateLimit, a 429 for a client that calls too often",
-          "mergedAt": "2026-11-26T19:43:09Z"
         }
       ]
     },
@@ -272,7 +277,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 133,
+      "stars": 135,
       "language": "TypeScript",
       "description": "One app for all your coding agents. Run Claude Code, Codex, Cursor and 20 more side by side, or hand them a job. Runs local models too (Ollama, LM Studio, llama.cpp). ",
       "ownerType": "User",
