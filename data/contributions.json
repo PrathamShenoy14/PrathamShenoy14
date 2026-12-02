@@ -9,6 +9,11 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/197389064?v=4",
       "prs": [
         {
+          "number": 751,
+          "title": "feat(rules): recognise Lighthouse CI as performance testing",
+          "mergedAt": "2026-12-01T05:51:15Z"
+        },
+        {
           "number": 740,
           "title": "feat(rules): recognise check-spelling as a linter",
           "mergedAt": "2026-11-27T05:49:56Z"
@@ -237,7 +242,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4172,
+      "stars": 4177,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
@@ -277,9 +282,9 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 135,
+      "stars": 139,
       "language": "TypeScript",
-      "description": "One app for all your coding agents. Run Claude Code, Codex, Cursor and 20 more side by side, or hand them a job. Runs local models too (Ollama, LM Studio, llama.cpp). ",
+      "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
       "ownerType": "User",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/89994154?v=4",
       "prs": [
