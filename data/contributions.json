@@ -192,7 +192,7 @@
     },
     {
       "repository": "JamshidS/aiset",
-      "stars": 16,
+      "stars": 17,
       "language": "Python",
       "description": "Turn your repos into a team of Claude Code agents with persistent memory, coordinated tasks, and a live dashboard.",
       "ownerType": "User",
@@ -242,7 +242,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4184,
+      "stars": 4185,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
@@ -282,7 +282,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 151,
+      "stars": 152,
       "language": "TypeScript",
       "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
       "ownerType": "User",
