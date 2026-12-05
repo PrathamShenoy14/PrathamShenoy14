@@ -112,7 +112,7 @@
     },
     {
       "repository": "emreocell/Praxi-Bot",
-      "stars": 27,
+      "stars": 28,
       "language": "Rust",
       "description": "Local-first, open-source AI agent platform built with Rust and Tauri. Desktop automation, multi-agent workflows, permission controls, and local or cloud LLMs.",
       "ownerType": "User",
@@ -217,7 +217,7 @@
     },
     {
       "repository": "NexyPy/nexy",
-      "stars": 11,
+      "stars": 12,
       "language": "Python",
       "description": "Next.js, in Python. Same file routes, same layouts, same islands, with Python on the server. FastAPI + Vite in one process: no second server, no CORS block.",
       "ownerType": "Organization",
