@@ -192,7 +192,7 @@
     },
     {
       "repository": "JamshidS/aiset",
-      "stars": 17,
+      "stars": 18,
       "language": "Python",
       "description": "Turn your repos into a team of Claude Code agents with persistent memory, coordinated tasks, and a live dashboard.",
       "ownerType": "User",
@@ -241,8 +241,33 @@
       ]
     },
     {
+      "repository": "RubahAnomali/patchlint",
+      "stars": 0,
+      "language": "Python",
+      "description": "Beginner-friendly security linter for Dockerfiles and GitHub Actions workflows. Every finding explains why it matters and how to fix it.",
+      "ownerType": "User",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/206820789?v=4",
+      "prs": [
+        {
+          "number": 65,
+          "title": "feat(cli): end text output with a count per severity",
+          "mergedAt": "2026-12-10T00:40:47Z"
+        },
+        {
+          "number": 63,
+          "title": "feat(github_actions): scan composite actions (action.yml) with GA001 and GA002",
+          "mergedAt": "2026-11-27T15:32:22Z"
+        },
+        {
+          "number": 59,
+          "title": "feat: add a GitHub Action so patchlint runs with uses:",
+          "mergedAt": "2026-11-26T19:33:23Z"
+        }
+      ]
+    },
+    {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4196,
+      "stars": 4197,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
@@ -257,26 +282,6 @@
           "number": 5434,
           "title": "feat(mcp): add Airtable to server catalog",
           "mergedAt": "2026-11-05T22:36:35Z"
-        }
-      ]
-    },
-    {
-      "repository": "RubahAnomali/patchlint",
-      "stars": 0,
-      "language": "Python",
-      "description": "Beginner-friendly security linter for Dockerfiles and GitHub Actions workflows. Every finding explains why it matters and how to fix it.",
-      "ownerType": "User",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/206820789?v=4",
-      "prs": [
-        {
-          "number": 63,
-          "title": "feat(github_actions): scan composite actions (action.yml) with GA001 and GA002",
-          "mergedAt": "2026-11-27T15:32:22Z"
-        },
-        {
-          "number": 59,
-          "title": "feat: add a GitHub Action so patchlint runs with uses:",
-          "mergedAt": "2026-11-26T19:33:23Z"
         }
       ]
     },
