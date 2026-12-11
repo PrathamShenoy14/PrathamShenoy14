@@ -2,7 +2,7 @@
   "repos": [
     {
       "repository": "MustacheCase/zanadir",
-      "stars": 196,
+      "stars": 198,
       "language": "Go",
       "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. GitHub Actions, GitLab CI and more.",
       "ownerType": "Organization",
@@ -72,7 +72,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 132,
+      "stars": 133,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -267,7 +267,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4197,
+      "stars": 4199,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
@@ -287,7 +287,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 158,
+      "stars": 161,
       "language": "TypeScript",
       "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
       "ownerType": "User",
@@ -312,6 +312,21 @@
           "number": 55,
           "title": "docs: add Decoy Mode request transformation examples",
           "mergedAt": "2026-10-08T04:33:26Z"
+        }
+      ]
+    },
+    {
+      "repository": "TheVicky1/GitVerse",
+      "stars": 23,
+      "language": "Go",
+      "description": "The GitHub Achievement Tracker - Know every badge, understand every tier, and track your progress. A complete Free, Open-Source GitHub achievement tracker made for Community use it with a web app or Go CLI.",
+      "ownerType": "User",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/224829651?v=4",
+      "prs": [
+        {
+          "number": 133,
+          "title": "feat(cli): add shell completion generator (bash, zsh, fish, powershell)",
+          "mergedAt": "2026-12-11T09:36:18Z"
         }
       ]
     },
