@@ -217,7 +217,7 @@
     },
     {
       "repository": "NexyPy/nexy",
-      "stars": 14,
+      "stars": 15,
       "language": "Python",
       "description": "Next.js, in Python. Same file routes, same layouts, same islands, with Python on the server. FastAPI + Vite in one process: no second server, no CORS block.",
       "ownerType": "Organization",
@@ -267,7 +267,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4205,
+      "stars": 4207,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
