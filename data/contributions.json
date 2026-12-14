@@ -2,9 +2,9 @@
   "repos": [
     {
       "repository": "MustacheCase/zanadir",
-      "stars": 198,
+      "stars": 200,
       "language": "Go",
-      "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. GitHub Actions, GitLab CI and more.",
+      "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code plugin and MCP server. GitHub Actions, GitLab CI and more.",
       "ownerType": "Organization",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/197389064?v=4",
       "prs": [
@@ -191,6 +191,36 @@
       ]
     },
     {
+      "repository": "NexyPy/nexy",
+      "stars": 15,
+      "language": "Python",
+      "description": "Next.js, in Python. Same file routes, same layouts, same islands, with Python on the server. FastAPI + Vite in one process: no second server, no CORS block.",
+      "ownerType": "Organization",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/194209359?v=4",
+      "prs": [
+        {
+          "number": 783,
+          "title": "feat(cli): add nx stats from public download and repository data",
+          "mergedAt": "2026-12-14T15:35:53Z"
+        },
+        {
+          "number": 737,
+          "title": "feat: list the pages of a dynamic route in the sitemap with static_params",
+          "mergedAt": "2026-11-30T20:09:41Z"
+        },
+        {
+          "number": 691,
+          "title": "test(e2e): measure the reload from save to browser",
+          "mergedAt": "2026-11-27T14:14:53Z"
+        },
+        {
+          "number": 672,
+          "title": "feat(router): add useRateLimit, a 429 for a client that calls too often",
+          "mergedAt": "2026-11-26T19:43:09Z"
+        }
+      ]
+    },
+    {
       "repository": "JamshidS/aiset",
       "stars": 18,
       "language": "Python",
@@ -212,31 +242,6 @@
           "number": 133,
           "title": "fix: parse supported GitHub issue references",
           "mergedAt": "2026-11-06T19:50:50Z"
-        }
-      ]
-    },
-    {
-      "repository": "NexyPy/nexy",
-      "stars": 15,
-      "language": "Python",
-      "description": "Next.js, in Python. Same file routes, same layouts, same islands, with Python on the server. FastAPI + Vite in one process: no second server, no CORS block.",
-      "ownerType": "Organization",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/194209359?v=4",
-      "prs": [
-        {
-          "number": 737,
-          "title": "feat: list the pages of a dynamic route in the sitemap with static_params",
-          "mergedAt": "2026-11-30T20:09:41Z"
-        },
-        {
-          "number": 691,
-          "title": "test(e2e): measure the reload from save to browser",
-          "mergedAt": "2026-11-27T14:14:53Z"
-        },
-        {
-          "number": 672,
-          "title": "feat(router): add useRateLimit, a 429 for a client that calls too often",
-          "mergedAt": "2026-11-26T19:43:09Z"
         }
       ]
     },
@@ -267,7 +272,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4207,
+      "stars": 4209,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
