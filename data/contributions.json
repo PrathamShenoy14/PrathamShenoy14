@@ -72,7 +72,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 132,
+      "stars": 137,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -112,7 +112,7 @@
     },
     {
       "repository": "emreocell/Praxi-Bot",
-      "stars": 30,
+      "stars": 31,
       "language": "Rust",
       "description": "Local-first, open-source AI agent platform built with Rust and Tauri. Desktop automation, multi-agent workflows, permission controls, and local or cloud LLMs.",
       "ownerType": "User",
@@ -292,7 +292,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 163,
+      "stars": 165,
       "language": "TypeScript",
       "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
       "ownerType": "User",
@@ -337,7 +337,7 @@
     },
     {
       "repository": "Ishannaik/seatsniper",
-      "stars": 6,
+      "stars": 7,
       "language": "TypeScript",
       "description": "Discord bot that watches BookMyShow and DMs you the moment tickets open. Self-hosted with one command. Bun + TypeScript + SQLite, no API keys.",
       "ownerType": "User",
