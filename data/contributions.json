@@ -72,7 +72,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 140,
+      "stars": 142,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -322,7 +322,7 @@
     },
     {
       "repository": "TheVicky1/GitVerse",
-      "stars": 23,
+      "stars": 24,
       "language": "Go",
       "description": "The GitHub Achievement Tracker - Know every badge, understand every tier, and track your progress. A complete Free, Open-Source GitHub achievement tracker made for Community use it with a web app or Go CLI.",
       "ownerType": "User",
