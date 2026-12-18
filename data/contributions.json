@@ -2,7 +2,7 @@
   "repos": [
     {
       "repository": "MustacheCase/zanadir",
-      "stars": 199,
+      "stars": 200,
       "language": "Go",
       "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code plugin and MCP server. GitHub Actions, GitLab CI and more.",
       "ownerType": "Organization",
