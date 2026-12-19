@@ -292,7 +292,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 168,
+      "stars": 169,
       "language": "TypeScript",
       "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
       "ownerType": "User",
