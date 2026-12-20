@@ -292,7 +292,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 170,
+      "stars": 172,
       "language": "TypeScript",
       "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
       "ownerType": "User",
@@ -354,7 +354,7 @@
       "repository": "AubaidFarrukh/smart-retry",
       "stars": 2,
       "language": "TypeScript",
-      "description": "Intelligent HTTP retry with exponential backoff, automatic failure logging, and replay support",
+      "description": "Retry Axios and Fetch requests, save the ones that still fail, and replay them later from code or the CLI",
       "ownerType": "User",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/28839724?v=4",
       "prs": [
