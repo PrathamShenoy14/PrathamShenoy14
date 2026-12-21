@@ -72,7 +72,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 146,
+      "stars": 147,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -292,7 +292,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 172,
+      "stars": 173,
       "language": "TypeScript",
       "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
       "ownerType": "User",
@@ -337,7 +337,7 @@
     },
     {
       "repository": "Ishannaik/seatsniper",
-      "stars": 7,
+      "stars": 8,
       "language": "TypeScript",
       "description": "Discord bot that watches BookMyShow and DMs you the moment tickets open. Self-hosted with one command. Bun + TypeScript + SQLite, no API keys.",
       "ownerType": "User",
