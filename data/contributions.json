@@ -272,7 +272,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4217,
+      "stars": 4218,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
