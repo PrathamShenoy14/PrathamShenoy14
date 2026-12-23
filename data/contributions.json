@@ -2,7 +2,7 @@
   "repos": [
     {
       "repository": "MustacheCase/zanadir",
-      "stars": 203,
+      "stars": 204,
       "language": "Go",
       "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code plugin and MCP server. GitHub Actions, GitLab CI and more.",
       "ownerType": "Organization",
@@ -112,7 +112,7 @@
     },
     {
       "repository": "emreocell/Praxi-Bot",
-      "stars": 37,
+      "stars": 41,
       "language": "Rust",
       "description": "Local-first, open-source AI agent platform built with Rust and Tauri. Desktop automation, multi-agent workflows, permission controls, and local or cloud LLMs.",
       "ownerType": "User",
