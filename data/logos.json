@@ -81,12 +81,18 @@
     "file": null,
     "source": null,
     "override": null,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-24"
   },
   "TheVicky1/GitVerse": {
     "file": null,
     "source": null,
     "override": null,
     "checkedAt": "2026-12-18"
+  },
+  "tubeagentkit/youtube-transcript-skills": {
+    "file": "tubeagentkit-youtube-transcript-skills.png",
+    "source": "owner avatar",
+    "override": null,
+    "checkedAt": "2026-12-24"
   }
 }

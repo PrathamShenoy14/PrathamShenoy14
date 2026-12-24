@@ -72,7 +72,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 147,
+      "stars": 148,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -112,7 +112,7 @@
     },
     {
       "repository": "emreocell/Praxi-Bot",
-      "stars": 41,
+      "stars": 43,
       "language": "Rust",
       "description": "Local-first, open-source AI agent platform built with Rust and Tauri. Desktop automation, multi-agent workflows, permission controls, and local or cloud LLMs.",
       "ownerType": "User",
@@ -302,6 +302,21 @@
           "number": 10,
           "title": "Add Qwen Code support over ACP",
           "mergedAt": "2026-11-02T22:49:39Z"
+        }
+      ]
+    },
+    {
+      "repository": "tubeagentkit/youtube-transcript-skills",
+      "stars": 42,
+      "language": "Shell",
+      "description": "YouTube transcript Agent Skill for Claude Code, Cursor, Codex and OpenClaw: fetch YouTube video transcripts, search videos, browse channels and playlists.",
+      "ownerType": "Organization",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/328486248?v=4",
+      "prs": [
+        {
+          "number": 3,
+          "title": "ci: run ShellCheck on skill scripts",
+          "mergedAt": "2026-12-24T05:32:40Z"
         }
       ]
     },
