@@ -84,10 +84,10 @@
     "checkedAt": "2026-12-24"
   },
   "TheVicky1/GitVerse": {
-    "file": null,
-    "source": null,
+    "file": "thevicky1-gitverse.png",
+    "source": "internal/webui/static/gitverse-favicon-512.png",
     "override": null,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-25"
   },
   "tubeagentkit/youtube-transcript-skills": {
     "file": "tubeagentkit-youtube-transcript-skills.png",
