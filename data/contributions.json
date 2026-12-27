@@ -2,7 +2,7 @@
   "repos": [
     {
       "repository": "MustacheCase/zanadir",
-      "stars": 206,
+      "stars": 207,
       "language": "Go",
       "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code plugin and MCP server. GitHub Actions, GitLab CI and more.",
       "ownerType": "Organization",
@@ -72,7 +72,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 153,
+      "stars": 154,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -292,7 +292,7 @@
     },
     {
       "repository": "splashxmoon/friday-code",
-      "stars": 175,
+      "stars": 176,
       "language": "TypeScript",
       "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
       "ownerType": "User",
