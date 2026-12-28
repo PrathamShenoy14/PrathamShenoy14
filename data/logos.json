@@ -94,5 +94,11 @@
     "source": "owner avatar",
     "override": null,
     "checkedAt": "2026-12-24"
+  },
+  "tragent-io/acurl": {
+    "file": "tragent-io-acurl.svg",
+    "source": "assets/logo-dark.svg",
+    "override": null,
+    "checkedAt": "2026-12-28"
   }
 }

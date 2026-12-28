@@ -2,7 +2,7 @@
   "repos": [
     {
       "repository": "MustacheCase/zanadir",
-      "stars": 213,
+      "stars": 216,
       "language": "Go",
       "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code plugin and MCP server. GitHub Actions, GitLab CI and more.",
       "ownerType": "Organization",
@@ -72,7 +72,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 160,
+      "stars": 162,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -362,6 +362,21 @@
           "number": 155,
           "title": "docs: clarify Bun trust handling for Docker",
           "mergedAt": "2026-11-18T08:45:55Z"
+        }
+      ]
+    },
+    {
+      "repository": "tragent-io/acurl",
+      "stars": 3,
+      "language": "Go",
+      "description": "acurl, cURL for Agent",
+      "ownerType": "Organization",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/321506445?v=4",
+      "prs": [
+        {
+          "number": 37,
+          "title": "feat(tap): attribute exchanges to client processes",
+          "mergedAt": "2026-12-28T18:51:16Z"
         }
       ]
     },
