@@ -2,7 +2,7 @@
   "repos": [
     {
       "repository": "MustacheCase/zanadir",
-      "stars": 216,
+      "stars": 217,
       "language": "Go",
       "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code plugin and MCP server. GitHub Actions, GitLab CI and more.",
       "ownerType": "Organization",
@@ -222,7 +222,7 @@
     },
     {
       "repository": "JamshidS/aiset",
-      "stars": 18,
+      "stars": 19,
       "language": "Python",
       "description": "Turn your repos into a team of Claude Code agents with persistent memory, coordinated tasks, and a live dashboard.",
       "ownerType": "User",
