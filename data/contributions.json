@@ -2,7 +2,7 @@
   "repos": [
     {
       "repository": "MustacheCase/zanadir",
-      "stars": 218,
+      "stars": 219,
       "language": "Go",
       "description": "Open-source CI/CD security tool: finds the security checks your pipeline is missing, and the ones that can never fail the build. CLI, GitHub Action, Claude Code plugin and MCP server. GitHub Actions, GitLab CI and more.",
       "ownerType": "Organization",
@@ -72,7 +72,7 @@
     },
     {
       "repository": "darshi1337/apogee",
-      "stars": 172,
+      "stars": 173,
       "language": "JavaScript",
       "description": "Private AI summarizer for anything you read. Inspired by Mozilla's Orbit.",
       "ownerType": "User",
@@ -272,7 +272,7 @@
     },
     {
       "repository": "pipeshub-ai/pipeshub-ai",
-      "stars": 4236,
+      "stars": 4238,
       "language": "Python",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
       "ownerType": "Organization",
@@ -337,7 +337,7 @@
     },
     {
       "repository": "TheVicky1/GitVerse",
-      "stars": 24,
+      "stars": 25,
       "language": "Go",
       "description": "Open-source GitHub Achievement Tracker & Progress Checker (Web App + Go CLI). Track Pull Shark, Starstruck, Galaxy Brain, Pair Extraordinaire, tiers & milestones.",
       "ownerType": "User",
